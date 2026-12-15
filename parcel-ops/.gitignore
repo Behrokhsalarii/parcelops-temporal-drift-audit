@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+*.py[cod]
+data/raw/*
+!data/raw/.gitkeep
+reports/generated/*
+!reports/generated/.gitkeep
+models/
+.DS_Store
